@@ -1,4 +1,3 @@
-
 <script setup lang="ts">
 defineProps<{
    /**
@@ -13,7 +12,7 @@ defineProps<{
   disabled?: boolean
   height?: string | number
   href?: string
-  icon?: any
+  icon?: string | boolean
   loading?: string | boolean
 }>()
 const emits = defineEmits<{
