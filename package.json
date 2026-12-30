@@ -41,12 +41,12 @@
     ]
   },
   "overrides": {
-    "tar": "8.1.12",
+    "tar": "8.2.3",
     "readdir-glob": {
-      "minimatch": "11.0.22"
+      "minimatch": "11.0.25"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.22"
+      "minimatch": "11.0.25"
     }
   }
 }
